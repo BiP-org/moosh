@@ -170,7 +170,7 @@ jobs:
       # temp output dir - NOT into `public` - so it must be copied in)
       # ----------------------------------------------------------------
       - name: Create apt repository
-        uses: morph027/apt-repo-action@v3
+        uses: morph027/apt-repo-action@v4
         id: create-apt-repo
         with:
           scan-dir: public
